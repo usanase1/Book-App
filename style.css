@@ -1,0 +1,98 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  transition: background 0.3s ease;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: var(--btn-color);
+}
+
+form, .controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+form input, .controls input, .controls select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+form button {
+  padding: 10px;
+  background: var(--btn-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+form button:hover {
+  opacity: 0.9;
+}
+
+#book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.book-item span {
+  font-weight: bold;
+}
+
+.book-item small {
+  display: block;
+  color: #555;
+  font-size: 0.9em;
+}
+
+.book-item button {
+  margin-left: 5px;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.edit-btn { background: #007BFF; }
+.delete-btn { background: white; color: #007BFF; }
+
+/* Responsive colors */
+:root {
+  --btn-color: #007BFF; /* default desktop (blue) */
+}
+
+@media (max-width: 1023px) and (min-width: 768px) {
+  body { background: #e9fce9; } /* tablet - light green */
+  :root { --btn-color: #28a745; } /* green */
+}
+
+@media (max-width: 767px) {
+  body { background: #f5e9ff; } /* mobile - light purple */
+  :root { --btn-color: #6f42c1; } /* purple */
+}
